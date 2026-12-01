@@ -38,21 +38,6 @@ export const catalog = [
         "A-01",
         "Wake Up",
         "один на станции, первый сигнал по рации"
-      ],
-      [
-        "A-02",
-        "Heat for Two",
-        ""
-      ],
-      [
-        "A-03",
-        "The White Bird",
-        ""
-      ],
-      [
-        "A-04",
-        "Three Knocks",
-        ""
       ]
     ]
   },
@@ -70,28 +55,7 @@ export const catalog = [
     "hook": "",
     "hookRu": "",
     "cast": [],
-    "episodes": [
-      [
-        "B-01",
-        "Coffee & Lies · 1",
-        ""
-      ],
-      [
-        "B-02",
-        "Coffee & Lies · 2",
-        ""
-      ],
-      [
-        "B-03",
-        "The Dock Nine File",
-        ""
-      ],
-      [
-        "B-04",
-        "The Real Slip",
-        ""
-      ]
-    ]
+    "episodes": []
   },
   {
     "id": "c",
@@ -106,28 +70,7 @@ export const catalog = [
     "hook": "",
     "hookRu": "",
     "cast": [],
-    "episodes": [
-      [
-        "C-01",
-        "Arrival",
-        ""
-      ],
-      [
-        "C-02",
-        "The Friday Question",
-        ""
-      ],
-      [
-        "C-03",
-        "The Road to the Light",
-        ""
-      ],
-      [
-        "C-04",
-        "The Friday Signature",
-        ""
-      ]
-    ]
+    "episodes": []
   },
   {
     "id": "d",
@@ -173,21 +116,6 @@ export const catalog = [
         "D-01",
         "First Day",
         "квартира в Камдене, лейбл, кофе на Ките и папарацци"
-      ],
-      [
-        "D-02",
-        "The Deal",
-        ""
-      ],
-      [
-        "D-03",
-        "The Unfinished Track",
-        ""
-      ],
-      [
-        "D-04",
-        "One More Take",
-        ""
       ]
     ]
   }
